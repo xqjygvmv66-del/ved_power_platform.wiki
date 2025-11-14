@@ -1,4 +1,3 @@
-Welcome to the ved_power_platform wiki!
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -674,6 +673,32 @@ href="file:///C:/Users/VED~1.BOO/AppData/Local/Temp/msohtmlclip1/01/clip_colorsc
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:minor-bidi;
 	mso-fareast-language:JA;}
+h3
+	{mso-style-priority:9;
+	mso-style-qformat:yes;
+	mso-style-link:"Heading 3 Char";
+	mso-style-next:Normal;
+	margin-top:8.0pt;
+	margin-right:0cm;
+	margin-bottom:4.0pt;
+	margin-left:0cm;
+	line-height:116%;
+	mso-pagination:widow-orphan lines-together;
+	page-break-after:avoid;
+	mso-outline-level:3;
+	font-size:14.0pt;
+	font-family:"Aptos",sans-serif;
+	mso-ascii-font-family:Aptos;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:Aptos;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;
+	mso-fareast-language:JA;
+	font-weight:normal;}
 a:link, span.MsoHyperlink
 	{mso-style-priority:99;
 	color:#0563C1;
@@ -686,6 +711,20 @@ a:visited, span.MsoHyperlinkFollowed
 	mso-themecolor:followedhyperlink;
 	text-decoration:underline;
 	text-underline:single;}
+span.Heading3Char
+	{mso-style-name:"Heading 3 Char";
+	mso-style-priority:9;
+	mso-style-unhide:no;
+	mso-style-locked:yes;
+	mso-style-link:"Heading 3";
+	mso-ansi-font-size:14.0pt;
+	mso-bidi-font-size:14.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:major-fareast;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:major-bidi;
+	color:#0F4761;}
 .MsoChpDefault
 	{mso-style-type:export-only;
 	mso-default-props:yes;
@@ -819,6 +858,9 @@ table.MsoTable15Grid4Accent1OddRow
 word-wrap:break-word'>
 <!--StartFragment-->
 
+<h3>Week 1 (Thu Nov 13 – Wed Nov 19): Canvas Apps + Power Fx basics; intro to
+Dataverse<o:p></o:p></h3>
+
 
 Time period | Learning focus area | Tasks / Activities /   Resources
 -- | -- | --
@@ -837,6 +879,7 @@ Week 1 goal | Foundation | Able to   create a canvas app with Dataverse back end
 </body>
 
 </html>
+Week 1 (Thu Nov 13 – Wed Nov 19): Canvas Apps + Power Fx basics; intro to Dataverse
 Time period	Learning focus area	Tasks / Activities / Resources
 Day 1 – Thu Nov 13	Canvas Apps: first app	Build your first canvas app from Excel; publish & share to yourself. [Get started with canvas apps (module)](https://learn.microsoft.com/en-us/training/modules/get-started-with-powerapps/)
 
